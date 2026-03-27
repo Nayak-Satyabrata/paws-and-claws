@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Paws & Claws — Find Your Forever Friend</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav-logo">🐾 Paws &amp; Claws</div>
+    <div class="nav-links">
+      <a href="#pets">Adopt</a>
+      <a href="#how">How it Works</a>
+      <a href="#shelters">Shelters</a>
+      <a href="rehome.html" class="nav-cta">Rehome a Pet</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-blob blob1"></div>
+    <div class="hero-blob blob2"></div>
+    <div class="hero-content">
+      <p class="hero-tag">Mumbai's Pet Adoption Platform</p>
+      <h1 class="hero-title">Every pet deserves<br/><em>a loving home.</em></h1>
+      <p class="hero-sub">Browse hundreds of cats, dogs, and small animals from shelters and caring owners across Mumbai & Navi Mumbai.</p>
+      <div class="hero-search">
+        <select id="filter-type">
+          <option value="">All Animals</option>
+          <option value="dog">Dogs</option>
+          <option value="cat">Cats</option>
+          <option value="other">Other</option>
+        </select>
+        <select id="filter-age">
+          <option value="">Any Age</option>
+          <option value="young">Young (0–2 yrs)</option>
+          <option value="adult">Adult (2–7 yrs)</option>
+          <option value="senior">Senior (7+ yrs)</option>
+        </select>
+        <button onclick="filterPets()">Search Pets</button>
+      </div>
+    </div>
+    <div class="hero-image">
+      <div class="hero-img-card">
+        <div class="pet-emoji-big">🐶</div>
+        <div class="hero-card-text">
+          <strong>Bruno</strong>
+          <span>Golden Retriever · 2 yrs</span>
+          <span class="badge-available">Available</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats">
+    <div class="stat"><span class="stat-num">240+</span><span>Pets Adopted</span></div>
+    <div class="stat"><span class="stat-num">18</span><span>Partner Shelters</span></div>
+    <div class="stat"><span class="stat-num">5</span><span>Cities Covered</span></div>
+    <div class="stat"><span class="stat-num">100%</span><span>Free Service</span></div>
+  </section>
+
+  <!-- PET LISTINGS -->
+  <section class="section" id="pets">
+    <div class="section-header">
+      <h2>Pets Looking for a Home</h2>
+      <p>Each one has been vaccinated and health-checked by our partner shelters.</p>
+    </div>
+    <div class="pet-grid" id="petGrid"></div>
+    <div class="load-more-wrap">
+      <button class="load-more" onclick="loadMore()">Load More Pets</button>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section how-section" id="how">
+    <div class="section-header">
+      <h2>How Adoption Works</h2>
+      <p>Simple, transparent, and always free.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-icon">🔍</div>
+        <h3>Browse & Filter</h3>
+        <p>Search by species, age, size, or location to find your perfect match.</p>
+      </div>
+      <div class="step">
+        <div class="step-icon">💬</div>
+        <h3>Connect</h3>
+        <p>Message the shelter or owner directly through our platform.</p>
+      </div>
+      <div class="step">
+        <div class="step-icon">🏠</div>
+        <h3>Meet & Adopt</h3>
+        <p>Visit the pet, complete a simple form, and bring them home.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- REHOME BANNER -->
+  <section class="rehome-banner">
+    <div class="rehome-content">
+      <h2>Need to rehome your pet?</h2>
+      <p>We help find loving families for pets whose owners can no longer care for them. No judgement — just help.</p>
+      <a href="rehome.html" class="btn-white">List Your Pet</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-logo">🐾 Paws &amp; Claws</div>
+    <p>Built with ❤️ to reduce abandonment and connect pets with loving homes.</p>
+    <p style="margin-top:8px;font-size:12px;opacity:0.5;">© 2025 Paws & Claws · Mumbai, India</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

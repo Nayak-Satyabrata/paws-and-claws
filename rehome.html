@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rehome a Pet — Paws & Claws</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">🐾 Paws &amp; Claws</a>
+    <div class="nav-links">
+      <a href="index.html#pets">Adopt</a>
+      <a href="index.html#how">How it Works</a>
+    </div>
+  </nav>
+
+  <div class="page-hero">
+    <h1>Rehome Your Pet</h1>
+    <p>Fill in the details below and we'll help find a loving home. We review every listing within 24 hours.</p>
+  </div>
+
+  <div class="form-container">
+    <form id="rehomeForm">
+      <div class="form-group">
+        <label>Pet Name</label>
+        <input type="text" placeholder="e.g. Bruno" required/>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Species</label>
+          <select required>
+            <option value="">Select...</option>
+            <option>Dog</option>
+            <option>Cat</option>
+            <option>Rabbit</option>
+            <option>Bird</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Age</label>
+          <input type="text" placeholder="e.g. 2 years" required/>
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Breed / Description</label>
+        <input type="text" placeholder="e.g. Golden Retriever, mixed breed..."/>
+      </div>
+      <div class="form-group">
+        <label>About Your Pet</label>
+        <textarea rows="4" placeholder="Describe their personality, habits, and what kind of home they'd thrive in..." required></textarea>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Your Name</label>
+          <input type="text" required/>
+        </div>
+        <div class="form-group">
+          <label>Contact Number</label>
+          <input type="tel" placeholder="+91 XXXXX XXXXX" required/>
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Location (City / Area)</label>
+        <input type="text" placeholder="e.g. Panvel, Navi Mumbai" required/>
+      </div>
+      <div class="form-group">
+        <label>Vaccinated?</label>
+        <select>
+          <option>Yes, fully vaccinated</option>
+          <option>Partially vaccinated</option>
+          <option>Not vaccinated</option>
+          <option>Not sure</option>
+        </select>
+      </div>
+      <button type="submit" class="submit-btn">Submit Listing</button>
+    </form>
+    <div id="successMsg" class="success-msg" style="display:none;">
+      ✅ Thank you! Your listing has been submitted. We'll review it within 24 hours and reach out to you.
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-logo">🐾 Paws &amp; Claws</div>
+    <p>© 2025 Paws & Claws · Mumbai, India</p>
+  </footer>
+
+  <script>
+    document.getElementById('rehomeForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      this.style.display = 'none';
+      document.getElementById('successMsg').style.display = 'block';
+    });
+  </script>
+</body>
+</html>
